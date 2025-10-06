@@ -1,8 +1,8 @@
 ## Hi there!
 
-My name is Filip and I am a second-year Computer Science student at the University of Bristol. I enjoy exploring areas such as software engineering, user-centered design, and algorithms.
+My name is Filip, and I am a second-year Computer Science student at the University of Bristol. I enjoy exploring areas such as software engineering, user-centered design, and algorithms.
 I’m particularly interested in frontend development and how thoughtful design impacts usability. When I'm not exploring new technologies, you can find me playing volleyball for the university team, running, cycling, or drawing.
 
-Recently, I built an AI engine for a digital version of the board game Scotland Yard. You can learn more about it [here](link to project)
+Recently, I built an AI engine for a digital version of the board game *Scotland Yard*. You can learn more about it [here](link to project).
 
-Most of my projects are were built to help me explore new programming languages, frameworks, and ideas. I'm currently learning about concurrency in Go and exploring Node.js.
+Most of my projects were built to help me explore new programming languages, frameworks, and ideas. I'm currently learning about concurrency in Go and exploring Node.js.
