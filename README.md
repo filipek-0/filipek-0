@@ -7,4 +7,4 @@ Recently, I built an AI engine for a digital version of the board game *Scotland
 
 I’ve also explored UI/UX design through personal projects - see my case study [here](https://www.notion.so/Ekoh-Case-Study-27080844719e804495a6ebbc754b46cc?source=copy_link)
 
-Most of my projects were built to help me explore new programming languages, frameworks, and ideas. I'm currently learning about concurrency in Go and exploring Node.js.
+Most of my projects were built to help me explore new programming languages, frameworks, and ideas. I'm currently working on a project which connects ML with graphical visualisation.
